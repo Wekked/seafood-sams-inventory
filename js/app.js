@@ -894,7 +894,9 @@ function MainApp(props) {
     e('header', {className:'app-header'},
       e('div', {className:'header-main'},
         e('div', {className:'brand'},
-          e('div', {className:'brand-icon'}, '\ud83e\udd9e'),
+          e('div', {className:'brand-icon', style:{background:'#FFFFFF', overflow:'hidden', padding:0}},
+            e('img', {src:'img/seafood-sams-fish.png', alt:"Seafood Sam's", style:{width:'100%', height:'100%', display:'block'}})
+          ),
           e('div', {className:'brand-text'},
             e('h1', null, "Seafood Sam's"),
             e('span', null, 'Falmouth, MA \u2014 Inventory')
