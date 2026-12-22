@@ -74,7 +74,7 @@ seafood-sams-inventory/
 ├── js/
 │   └── app.js              # React application (no build step needed)
 ├── data/
-│   └── inventory.json      # Inventory data (384 items from Sysco export)
+│   └── inventory.json      # Empty on purpose; live data comes from Supabase
 └── README.md
 ```
 
@@ -89,15 +89,7 @@ No `npm install`, no webpack, no build step. Just static files you can host anyw
 
 ## Data
 
-The initial inventory data (`data/inventory.json`) was exported from the Sysco Inventory application on November 17, 2025. It contains 384 items across:
-
-| Category | Items | Value |
-|---|---|---|
-| Paper & Supplies | 123 | $19,288.57 |
-| Food | 228 | $17,660.17 |
-| Merchandise | 9 | $4,443.00 |
-| Beer & Wine | 24 | $1,105.10 |
-| **Total** | **384** | **$42,496.67** |
+The live inventory is stored in Supabase and loads after sign-in. `data/inventory.json` is intentionally empty so no restaurant data is published on this public site.
 
 ### Locations (13)
 Beer/Wine, Bread Supplies, Cellar, Cellar Walkin, Dairy, Inside Freezer, Marion Prep Stuff, Misc, Outside Freezer, PRODUCE, Pepsi products, Sam's Merchandise, Upstairs Walkin
