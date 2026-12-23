@@ -160,6 +160,11 @@ closeInventory: function() {
       .limit(12);
   },
 
+  // Every closed period, oldest first (used by Export > Period history)
+  loadAllSnapshots: function() {
+    return supabase.from('inventory_snapshots').select('*').order('closed_date', { ascending: true });
+  },
+
   loadCustomOrders: function() {
     return supabase
       .from('location_sort_orders')
